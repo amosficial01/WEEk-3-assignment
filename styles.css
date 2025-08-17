@@ -1,0 +1,162 @@
+/*
+    =======================================================
+    CSS BASICS & THE BOX MODEL - Mutha Hotel Stylesheet
+    =======================================================
+    This file contains all the styling for the index.html page.
+    It demonstrates the use of basic CSS properties and the
+    CSS Box Model (margin, padding, border).
+*/
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #e6f7ff; 
+    color: #333;
+   
+    padding: 20px;
+}
+
+main {
+    background-color: #ffffff;
+    padding: 30px; 
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    color: #004d66;
+    border-bottom: 2px solid #b3e0ff;
+    padding-bottom: 10px; 
+    text-align: center;
+    margin-bottom: 25px;
+
+h3 {
+    color: #007399;
+    margin-top: 35px; 
+}
+
+
+.content-showcase {
+    
+    padding: 20px;
+    margin: 40px 0;
+    border: 1px solid #cceeff;
+    background-color: #f0faff;
+    border-radius: 8px;
+}
+
+ul, ol {
+    
+    padding-left: 40px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* --------------------
+   3. Table Styling
+   -------------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #f0faff;
+}
+
+th, td {
+    border: 1px solid #cceeff;
+    padding: 12px; 
+    text-align: left;
+}
+
+th {
+    background-color: #007399;
+    color: white;
+    font-weight: bold;
+}
+
+
+.media-section {
+    text-align: center;
+}
+
+.media-container {
+    
+    display: inline-block;
+    max-width: 100%;
+    margin: 15px; 
+    padding: 10px;
+    border: 2px solid #004d66; 
+    background-color: #f0faff;
+    border-radius: 8px;
+}
+
+img, video, audio {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.form-section {
+    padding: 25px; 
+    margin-top: 40px; 
+    background-color: #f0faff;
+    border-radius: 10px;
+    border: 1px solid #cceeff;
+}
+
+form fieldset {
+    border: 1px solid #007399;
+    padding: 20px;
+    margin-bottom: 25px; 
+    border-radius: 8px;
+}
+
+form legend {
+    font-weight: bold;
+    color: #004d66;
+    padding: 0 10px;
+    font-size: 1.2em;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px; 
+    font-weight: bold;
+    color: #004d66;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px; 
+    margin-bottom: 18px; /* Space between input fields */
+    border: 1px solid #b3e0ff;
+    border-radius: 6px;
+    box-sizing: border-box; 
+    font-size: 1em;
+}
+
+button[type="submit"] {
+    background-color: #007399;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #005a73;
+}
